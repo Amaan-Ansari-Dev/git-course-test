@@ -1,2 +1,4 @@
 file 2 content
 Add more content to file 2
+
+added new content to file 2
